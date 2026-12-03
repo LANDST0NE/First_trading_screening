@@ -93,7 +93,7 @@ INVEST_TOKEN=t.your_token_here
 ## Структура проекта
 
 ```text
-├── .env                  # Секретный токен API (в .gitignore)
+├── .env                  # Токен API
 ├── .env.example          # Шаблон конфигурации
 ├── .gitignore            # Исключения git (секреты, venv, кэш, отчёты)
 ├── requirements.txt      # Зависимости проекта
